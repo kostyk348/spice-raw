@@ -70,4 +70,4 @@ case-sensitive column names, and two regressions found while writing the README 
 
 ## Licence
 
-MITPA-1.2.
+MITPA-1.3.
